@@ -1,6 +1,6 @@
 # AdZeroList - Generated Blocklists
 
-**Last Updated:** 2026-12-05 10:06:50 UTC
+**Last Updated:** 2026-12-06 09:50:08 UTC
 
 ## Direct Download Links
 
@@ -33,6 +33,6 @@
 
 ## Statistics
 
-- **Total blocked domains**: 270909
-- **Build date**: 2026-12-05 10:06:50 UTC
+- **Total blocked domains**: 270896
+- **Build date**: 2026-12-06 09:50:08 UTC
 - **Source**: [AdZeroList Repository](https://github.com/eikarna/AdZeroList)
